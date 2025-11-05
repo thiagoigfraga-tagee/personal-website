@@ -15,10 +15,15 @@ class SetLocaleForLivewire
      */
     public function handle(Request $request, Closure $next): Response
     {
-        // Se é uma requisição do Livewire, definir locale da sessão
-        if ($request->is('livewire/*')) {
+        // Se é uma requisição do Livewire ou tem o header Livewire, definir locale da sessão
+        if ($request->is('livewire/*') || $request->hasHeader('X-Livewire')) {
             $locale = session('locale', config('app.fallback_locale', 'pt'));
-            app()->setLocale($locale);
+
+            // Valida se o locale é suportado
+            $supportedLocales = array_keys(config('laravellocalization.supportedLocales', []));
+            if (in_array($locale, $supportedLocales)) {
+                app()->setLocale($locale);
+            }
         }
 
         return $next($request);

@@ -143,6 +143,9 @@ new class extends Component {
                         <textarea id="content" wire:model="content" x-data="{
                             editor: null,
                             init() {
+                                let attempts = 0;
+                                const maxAttempts = 50; // 5 segundos no máximo
+
                                 const initEditor = () => {
                                     if (window.EasyMDE) {
                                         this.editor = new EasyMDE({
@@ -164,8 +167,12 @@ new class extends Component {
                                             @this.set('content', this.editor.value());
                                         });
 
-                                    } else {
+                                    } else if (attempts < maxAttempts) {
+                                        attempts++;
                                         setTimeout(initEditor, 100);
+                                    } else {
+                                        console.error('EasyMDE não pôde ser carregado após ' + maxAttempts + ' tentativas');
+                                        alert('Erro ao carregar o editor. Por favor, recarregue a página.');
                                     }
                                 };
 

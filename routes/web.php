@@ -68,7 +68,7 @@ Route::group(['prefix' => LaravelLocalization::setLocale()], function () {
         return redirect('/');
     })->middleware('auth')->name('logout');
 
-    Route::middleware(['auth'])->group(function () {
+    Route::middleware(['auth', 'admin'])->group(function () {
         // Admin/Editor Routes
         Route::prefix('admin')->name('admin.')->group(function () {
             Route::get('/', function () {

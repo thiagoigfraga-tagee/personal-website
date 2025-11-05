@@ -32,18 +32,53 @@ class Post extends Model
     protected static function boot()
     {
         parent::boot();
-        
+
         static::creating(function ($post) {
             if (empty($post->slug)) {
-                $post->slug = Str::slug($post->title);
+                $post->slug = static::generateUniqueSlug($post->title);
             }
         });
-        
+
         static::updating(function ($post) {
-            if ($post->isDirty('title') && empty($post->slug)) {
-                $post->slug = Str::slug($post->title);
+            if ($post->isDirty('title') && $post->isDirty('slug')) {
+                // Se ambos mudaram, valida o novo slug
+                $post->slug = static::generateUniqueSlug($post->slug, $post->id);
+            } elseif ($post->isDirty('title') && !$post->isDirty('slug')) {
+                // Se apenas o título mudou, gera novo slug
+                $post->slug = static::generateUniqueSlug($post->title, $post->id);
             }
         });
+    }
+
+    /**
+     * Gera um slug único
+     */
+    protected static function generateUniqueSlug(string $title, ?int $ignoreId = null): string
+    {
+        $slug = Str::slug($title);
+        $originalSlug = $slug;
+        $counter = 1;
+
+        while (static::slugExists($slug, $ignoreId)) {
+            $slug = $originalSlug . '-' . $counter;
+            $counter++;
+        }
+
+        return $slug;
+    }
+
+    /**
+     * Verifica se o slug já existe
+     */
+    protected static function slugExists(string $slug, ?int $ignoreId = null): bool
+    {
+        $query = static::where('slug', $slug);
+
+        if ($ignoreId) {
+            $query->where('id', '!=', $ignoreId);
+        }
+
+        return $query->exists();
     }
 
     /**
