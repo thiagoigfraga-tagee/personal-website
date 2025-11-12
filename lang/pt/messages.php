@@ -158,13 +158,18 @@ return [
     'about_p1' => 'Desenvolvedor de Software <span class="font-bold text-purple-500">dedicado</span>, com <span class="font-bold text-purple-500">base sólida em matemática computacional</span> e <span class="font-bold text-purple-500">experiência do usuário</span>. Conhecimento avançado das linguagens <span class="font-bold text-purple-500">PHP</span>, <span class="font-bold text-purple-500">JavaScript</span> e frameworks modernos como <span class="font-bold text-purple-500">Laravel</span> e <span class="font-bold text-purple-500">React.js</span>.',
     'about_p2' => 'Hábil na <span class="font-bold text-purple-500">resolução de problemas</span> e na entrega de soluções de <span class="font-bold text-purple-500">software de alta qualidade</span>, com foco em <span class="font-bold text-purple-500">UX/UI Design</span> e desenvolvimento de <span class="font-bold text-purple-500">aplicações web escaláveis</span>.',
     
+    // Experience - Elogroup
+    'job_title_jr_developer' => 'Desenvolvedor de Software Jr.',
+    'company_elogroup' => 'Elogroup (Consultoria e Transformação Digital)',
+    'exp_elogroup_1' => 'Desenvolvimento de software e <span class="font-bold text-green-500">transformação digital</span> aplicando conhecimentos em <span class="font-bold text-green-500">tecnologia</span> e <span class="font-bold text-green-500">desenvolvimento</span>',
+
     // Experience - Tagee
     'job_title_intern' => 'Estagiário em Desenvolvimento de Software',
     'company_tagee' => 'Tagee Tech (Software House)',
     'exp_tagee_1' => 'Desenvolvimento e manutenção de aplicações web com <span class="font-bold text-green-500">Laravel</span>, <span class="font-bold text-green-500">Livewire</span> e <span class="font-bold text-green-500">Alpine.js</span>',
     'exp_tagee_2' => 'Construção de componentes reativos reutilizáveis com <span class="font-bold text-green-500">Tailwind CSS</span> e <span class="font-bold text-green-500">DaisyUI</span>',
     'exp_tagee_3' => 'Integrações com APIs: <span class="font-bold text-green-500">ViaCEP</span>, <span class="font-bold text-green-500">TomTom Maps</span>, <span class="font-bold text-green-500">Asaas</span>, <span class="font-bold text-green-500">Pagarme</span>... e <span class="font-bold text-green-500">mais</span>!',
-    
+
     // Experience - Hank Bier
     'job_title_assistant' => 'Atendente e Assistente',
     'company_hank' => 'Cervejaria Hank Bier',

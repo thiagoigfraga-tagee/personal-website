@@ -82,6 +82,71 @@ return [
     'filter_by_status' => 'Filtrar por status',
     'all' => 'Todos',
     
+    // Home Page Sections
+    'about_me' => 'Sobre mim',
+    'professional_experience' => 'Experiência Profissional',
+    'education' => 'Educação',
+    'technical_skills' => 'Habilidades Técnicas',
+    'languages' => 'Idiomas',
+    'current' => 'Atual',
+    'remote' => 'Remoto',
+    'native' => 'Nativo',
+    'advanced' => 'Avançado',
+    'portuguese' => 'Português',
+    'english' => 'Inglês',
+
+    // Home Page Content
+    'job_title' => 'Desenvolvedor de Software Jr.',
+    'job_ecosystem' => 'Ecossistema PHP/Laravel',
+    'job_field' => 'Computação',
+    'location' => 'Guarapuava, Paraná, Brasil',
+
+    // About Section
+    'about_p1' => 'Desenvolvedor de Software <span class="font-bold text-purple-500">dedicado</span>, com <span class="font-bold text-purple-500">base sólida em matemática computacional</span> e <span class="font-bold text-purple-500">experiência do usuário</span>. Conhecimento avançado das linguagens <span class="font-bold text-purple-500">PHP</span>, <span class="font-bold text-purple-500">JavaScript</span> e frameworks modernos como <span class="font-bold text-purple-500">Laravel</span> e <span class="font-bold text-purple-500">React.js</span>.',
+    'about_p2' => 'Hábil na <span class="font-bold text-purple-500">resolução de problemas</span> e na entrega de soluções de <span class="font-bold text-purple-500">software de alta qualidade</span>, com foco em <span class="font-bold text-purple-500">UX/UI Design</span> e desenvolvimento de <span class="font-bold text-purple-500">aplicações web escaláveis</span>.',
+
+    // Experience - Elogroup
+    'job_title_jr_developer' => 'Desenvolvedor de Software Jr.',
+    'company_elogroup' => 'Elogroup (Consultoria e Transformação Digital)',
+    'exp_elogroup_1' => 'Desenvolvimento de software e <span class="font-bold text-green-500">transformação digital</span> aplicando conhecimentos em <span class="font-bold text-green-500">tecnologia</span> e <span class="font-bold text-green-500">desenvolvimento</span>',
+
+    // Experience - Tagee
+    'job_title_intern' => 'Estagiário em Desenvolvimento de Software',
+    'company_tagee' => 'Tagee Tech (Software House)',
+    'exp_tagee_1' => 'Desenvolvimento e manutenção de aplicações web com <span class="font-bold text-green-500">Laravel</span>, <span class="font-bold text-green-500">Livewire</span> e <span class="font-bold text-green-500">Alpine.js</span>',
+    'exp_tagee_2' => 'Construção de componentes reativos reutilizáveis com <span class="font-bold text-green-500">Tailwind CSS</span> e <span class="font-bold text-green-500">DaisyUI</span>',
+    'exp_tagee_3' => 'Integrações com APIs: <span class="font-bold text-green-500">ViaCEP</span>, <span class="font-bold text-green-500">TomTom Maps</span>, <span class="font-bold text-green-500">Asaas</span>, <span class="font-bold text-green-500">Pagarme</span>... e <span class="font-bold text-green-500">mais</span>!',
+
+    // Experience - Hank Bier
+    'job_title_assistant' => 'Atendente e Assistente',
+    'company_hank' => 'Cervejaria Hank Bier',
+    'exp_hank' => 'Primeiro emprego. Desenvolvimento de habilidades de <span class="font-bold">trabalho em equipe</span>, <span class="font-bold">comunicação</span> e <span class="font-bold">gestão de tempo</span>',
+
+    // Education - UNICENTRO
+    'edu_bachelor' => 'Bacharelado em Ciência da Computação',
+    'edu_unicentro' => 'UNICENTRO • Universidade Estadual do Centro-Oeste',
+    'edu_unicentro_1' => 'Minha principal formação, me deu uma forte base teórica e prática em <span class="font-bold text-orange-500">programação</span>',
+    'edu_unicentro_2' => 'Foi aqui que desenvolvi <span class="font-bold text-orange-500">raciocínio lógico</span> e habilidades de <span class="font-bold text-orange-500">resolução de problemas</span>',
+
+    // Education - Origamid
+    'edu_webdev' => 'Desenvolvimento Web',
+    'edu_origamid' => 'Origamid • Escola Online',
+    'edu_origamid_1' => 'Web Design, UX/UI Design, HTML, CSS, JavaScript ES6+ e React.js',
+    'edu_origamid_2' => 'Foi aqui que desenvolvi grande parte das minhas habilidades no desenvolvimento web, sendo uma das minhas grandes inspirações até hoje',
+
+    // Skills Section Labels
+    'skills_backend' => 'Backend & Frameworks',
+    'skills_frontend' => 'Frontend & Estilo',
+    'skills_database' => 'Banco de Dados & Ferramentas',
+    'skills_specializations' => 'Especializações',
+
+    // Specializations
+    'spec_uxui' => 'UX/UI Design',
+    'spec_webdesign' => 'Web Design',
+    'spec_computational_math' => 'Matemática Computacional',
+
     // Other
     'view_site' => 'Ver Site',
+    'featured_posts' => 'Posts em Destaque',
+    'see_all_posts' => 'Ver todos os posts',
 ];

@@ -60,25 +60,40 @@
                     <span class="text-green-500">//</span> {{ __('messages.professional_experience') }}
                 </h2>
                 <div class="space-y-8">
-                    <!-- Tagee Tech -->
+                    <!-- Elogroup -->
                     <div class="border-l-2 border-green-500 pl-6">
                         <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">{{ __('messages.job_title_intern') }}</h3>
-                            <span class="text-sm text-zinc-500 font-mono">Jul 2025 — <span
+                            <h3 class="text-xl font-bold text-white">{{ __('messages.job_title_jr_developer') }}</h3>
+                            <span class="text-sm text-zinc-500 font-mono">Nov 2025 — <span
                                     class="text-green-500">{{ __('messages.current') }}</span> </span>
                         </div>
-                        <p class="font-semibold text-green-500 mb-3">{{ __('messages.company_tagee') }} • {{ __('messages.remote') }}</p>
+                        <p class="font-semibold text-green-500 mb-3">{{ __('messages.company_elogroup') }} • {{ __('messages.remote') }}</p>
                         <ul class="space-y-2 text-zinc-400">
                             <li class="flex gap-2">
                                 <span class="text-green-500 mt-1">▹</span>
+                                <span>{!! __('messages.exp_elogroup_1') !!}</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tagee Tech -->
+                    <div class="border-l-2 border-zinc-700 pl-6">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                            <h3 class="text-xl font-bold text-white">{{ __('messages.job_title_intern') }}</h3>
+                            <span class="text-sm text-zinc-500 font-mono">Jul 2025 — Nov 2025</span>
+                        </div>
+                        <p class="text-zinc-400 mb-3">{{ __('messages.company_tagee') }} • {{ __('messages.remote') }}</p>
+                        <ul class="space-y-2 text-zinc-400">
+                            <li class="flex gap-2">
+                                <span class="text-zinc-500 mt-1">▹</span>
                                 <span>{!! __('messages.exp_tagee_1') !!}</span>
                             </li>
                             <li class="flex gap-2">
-                                <span class="text-green-500 mt-1">▹</span>
+                                <span class="text-zinc-500 mt-1">▹</span>
                                 <span>{!! __('messages.exp_tagee_2') !!}</span>
                             </li>
                             <li class="flex gap-2">
-                                <span class="text-green-500 mt-1">▹</span>
+                                <span class="text-zinc-500 mt-1">▹</span>
                                 <span>{!! __('messages.exp_tagee_3') !!}</span>
                             </li>
                         </ul>
