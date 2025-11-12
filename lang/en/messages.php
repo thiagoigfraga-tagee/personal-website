@@ -158,13 +158,18 @@ return [
     'about_p1' => '<span class="font-bold text-purple-500">Dedicated</span> Software Developer with a <span class="font-bold text-purple-500">solid foundation in computational mathematics</span> and <span class="font-bold text-purple-500">user experience</span>. Advanced knowledge of <span class="font-bold text-purple-500">PHP</span>, <span class="font-bold text-purple-500">JavaScript</span> languages and modern frameworks like <span class="font-bold text-purple-500">Laravel</span> and <span class="font-bold text-purple-500">React.js</span>.',
     'about_p2' => 'Skilled in <span class="font-bold text-purple-500">problem solving</span> and delivering <span class="font-bold text-purple-500">high-quality software</span> solutions, with a focus on <span class="font-bold text-purple-500">UX/UI Design</span> and developing <span class="font-bold text-purple-500">scalable web applications</span>.',
     
+    // Experience - Elogroup
+    'job_title_jr_developer' => 'Jr. Software Developer',
+    'company_elogroup' => 'Elogroup (Digital Transformation Consulting)',
+    'exp_elogroup_1' => 'Software development and <span class="font-bold text-green-500">digital transformation</span> applying <span class="font-bold text-green-500">technology</span> and <span class="font-bold text-green-500">development</span> knowledge',
+
     // Experience - Tagee
     'job_title_intern' => 'Software Development Intern',
     'company_tagee' => 'Tagee Tech (Software House)',
     'exp_tagee_1' => 'Development and maintenance of web applications with <span class="font-bold text-green-500">Laravel</span>, <span class="font-bold text-green-500">Livewire</span> and <span class="font-bold text-green-500">Alpine.js</span>',
     'exp_tagee_2' => 'Building reusable reactive components with <span class="font-bold text-green-500">Tailwind CSS</span> and <span class="font-bold text-green-500">DaisyUI</span>',
     'exp_tagee_3' => 'API integrations: <span class="font-bold text-green-500">ViaCEP</span>, <span class="font-bold text-green-500">TomTom Maps</span>, <span class="font-bold text-green-500">Asaas</span>, <span class="font-bold text-green-500">Pagarme</span>... and <span class="font-bold text-green-500">more</span>!',
-    
+
     // Experience - Hank Bier
     'job_title_assistant' => 'Attendant and Assistant',
     'company_hank' => 'Hank Bier Brewery',
